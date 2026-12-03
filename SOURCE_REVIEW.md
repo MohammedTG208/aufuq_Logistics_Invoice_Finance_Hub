@@ -54,6 +54,6 @@ All demo pages use relative links, Arabic RTL structure, and the shared styleshe
 
 ## Implementation and review status
 
-- Static HTML, CSS, and vanilla JavaScript; no backend, persistent data capture, real financing workflow, or API integration.
+- Static HTML, CSS, and vanilla JavaScript; no backend, persistent data capture, real financing workflow, or API integration. Pages now reference root-level `./style.css` and `./script.js` to make GitHub Pages uploads simpler. The previous `css/` and `js/` copies remain as legacy duplicates; edit the root-level files going forward.
 - Responsive RTL layout, mobile navigation, FAQ disclosure elements, reduced-motion handling, and subtle scroll reveals are included.
 - This environment did not permit running browser-based visual checks or cross-device testing. Review the page at desktop, tablet, and mobile sizes and replace the placeholder contact before publication.
