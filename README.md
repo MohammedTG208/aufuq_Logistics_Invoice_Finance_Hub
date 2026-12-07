@@ -1,126 +1,40 @@
-# سيولة لوجستك | Logistics Invoice Finance Hub
+﻿# سيولة لوجستك — Logistics Invoice Finance Hub
 
-A digital platform concept designed to connect logistics SMEs with licensed financing partners, enabling businesses to access early liquidity against approved invoices for completed logistics services.
+An Arabic-first, RTL static website and interactive concept demo for a proposed logistics invoice finance hub. It explains the business model and presents sample SME and financing-partner journeys.
 
-## 📌 Project Overview
+## Important demo notice
 
-**سيولة لوجستك (Logistics Invoice Finance Hub)** aims to simplify access to financing for small and medium-sized businesses operating in the logistics sector.
+This is a front-end demonstration only. It has no backend, database, authentication, real file uploads, external API integrations, or real financing transactions. Sample amounts, parties, statuses, and decisions are illustrative. The platform is presented as a technology and verification layer; a licensed financing partner makes financing decisions and provides financing. All proposed service integrations require validation.
 
-Instead of waiting for an invoice to reach its payment due date, eligible businesses can submit their invoices through the platform and receive potential early financing from licensed financial institutions.
+## Pages
 
-The platform acts as a technology, verification, and connectivity layer between logistics businesses and financing partners.
+- `index.html` — project overview and links to all demo pages
+- `sme-dashboard.html` — sample logistics SME dashboard
+- `submit-invoice.html` — five-step sample invoice form
+- `invoice-verification.html` — four verification stages
+- `financing-offer.html` — illustrative financing offer
+- `disbursement.html` — local-only disbursement progress simulation
+- `settlement.html` — illustrative collection and settlement
+- `financing-partner.html` — sample financing-partner review dashboard
+- `ecosystem.html` — proposed ecosystem and integrations
 
-**Important:** The platform does not provide financing directly. Financing decisions and funding are handled by licensed financing partners.
+## Run locally
 
-## 🎯 Project Objectives
+No build step or package installation is required. Open `index.html` in a browser, or serve this directory with any static file server. Keep the HTML pages and root `style.css` and `script.js` together.
 
-- Improve cash flow for logistics SMEs.
-- Reduce the impact of delayed invoice payments.
-- Simplify invoice submission and verification.
-- Connect logistics businesses with licensed financing partners.
-- Improve transparency throughout the financing lifecycle.
-- Support the logistics ecosystem through digital integration.
+## Publish with GitHub Pages
 
-## 🔄 How It Works
+1. Upload the project files and folders to a GitHub repository.
+2. In **Settings → Pages**, choose **Deploy from a branch**.
+3. Select the branch containing the project and the repository root (`/`) as the publishing folder.
+4. Save, then open the Pages URL after deployment completes.
 
-The proposed financing journey consists of five main steps:
+`index.html` is the site entry point. Asset and page links are relative, so the project also works when published under a repository subpath. File and folder capitalization must remain unchanged.
 
-1. **Invoice Submission** – The logistics business submits an invoice for a completed service.
-2. **Verification** – The platform verifies the establishment, invoice acceptance, service completion, and duplicate financing status.
-3. **Financing Offer** – A licensed financing partner reviews the request and provides a potential financing offer.
-4. **Disbursement** – The financing partner disburses the agreed amount after acceptance and completion of the required procedures.
-5. **Collection & Settlement** – The invoice is collected at maturity, followed by settlement between the relevant parties.
+## Shared assets
 
-## 👥 Key Stakeholders
+The canonical shared assets are root-level `style.css` and `script.js`. The old `css/style.css` and `js/script.js` paths are kept as small compatibility shims for any older local links; new pages should reference the root-level files.
 
-- **Logistics SMEs:** Submit eligible invoices and seek early liquidity.
-- **Business Owners:** Manage requests and monitor financing progress.
-- **Licensed Financing Partners:** Review requests, make financing decisions, and provide funding.
-- **Technology Ecosystem:** Supports verification, documentation, and connectivity.
+## Source notes
 
-## 🛠️ Technology Stack
-
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap 5
-
-## 📂 Project Structure
-
-```text
-Logistics-Invoice-Finance-Hub/
-│
-├── index.html
-├── sme-dashboard.html
-├── submit-invoice.html
-├── invoice-verification.html
-├── financing-offer.html
-├── disbursement.html
-├── settlement.html
-├── financing-partner.html
-├── ecosystem.html
-│
-├── css/
-│   └── style.css
-│
-├── js/
-│   ├── script.js
-│   └── demo-data.js
-│
-└── assets/
-    ├── images/
-    ├── icons/
-    └── logos/
-```
-
-## 🚀 Getting Started
-
-This project is a static website demo. No backend or database is required.
-
-### Run Locally
-
-1. Clone the repository:
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-2. Open the project folder.
-
-3. Open `index.html` in your browser.
-
-Alternatively, use the Live Server extension in Visual Studio Code.
-
-## 🧪 Demo Scope
-
-This project is intended for demonstration and concept validation.
-
-- Sample invoices and financial amounts are illustrative.
-- Financing statuses and decisions are simulated.
-- No actual financing transactions are performed.
-- No real payment processing is implemented.
-- No backend services or production integrations are connected.
-
-## 🔐 Business & Regulatory Positioning
-
-The platform serves as a technology and verification layer.
-
-Licensed financing partners remain responsible for:
-- Financing eligibility assessment.
-- Financing decisions.
-- Financing terms and fees.
-- Disbursement of funds.
-- Relevant collection and settlement arrangements.
-
-The platform does not act as a lender.
-
-## 📈 Project Vision
-
-To create a connected digital financing ecosystem that helps logistics businesses manage cash flow more efficiently and access financing opportunities through licensed financial partners.
-
----
-
-**Project Name:** سيولة لوجستك  
-**English Name:** Logistics Invoice Finance Hub  
-**Project Type:** Interactive Static Website Demo  
-**Status:** Concept Demonstration  
+See [SOURCE_REVIEW.md](SOURCE_REVIEW.md) for the source review, verified context, and items requiring validation.
